@@ -1,5 +1,25 @@
 [
   {
+    "workplace": "Boston, MA",
+    "applyFirst": false,
+    "employment": "Full-time",
+    "stretch": false,
+    "color": "#2563EB",
+    "salary": "Not listed",
+    "applicants": "46 applicants",
+    "posted": "7 hours ago",
+    "notes": "New Fri Dec 25 ~7 PM ET. LinkedIn id 4497340734. 46 applicants. Employer description is in a linked document that was not readable. Career.io labels it entry level.",
+    "why": "British International School of Boston Admissions and Marketing Assistant. Boston, MA. Full-time. Pay not listed. Assistant title, and Career.io labels the role entry level. 46 applicants.",
+    "initials": "BI",
+    "id": "british-international-school-admissions-marketing-assistant-dec25pm7",
+    "title": "Admissions and Marketing Assistant",
+    "company": "British International School of Boston",
+    "city": "Boston",
+    "location": "Boston, MA",
+    "experience": "Assistant role; Career.io labels it entry level; full requirements were not listed on LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4497340734/"
+  },
+  {
     "workplace": "New York, NY (hybrid)",
     "applyFirst": false,
     "employment": "Full-time",
@@ -857,26 +877,6 @@
     "stretch": false,
     "notes": "New Thu Dec 24 ~1 AM ET. LinkedIn id 4499974297. Over 200 applicants. Staffing firm posting for an unnamed client.",
     "initials": "CS",
-    "color": "#2563EB"
-  },
-  {
-    "id": "swooped-marketing-coordinator-dec24am",
-    "title": "Marketing Coordinator",
-    "company": "Swooped",
-    "city": "Remote",
-    "location": "United States (Remote)",
-    "workplace": "Remote, United States",
-    "salary": "$55,000 - $75,000",
-    "experience": "1-3 years in marketing, event coordination, or related, preferably B2B SaaS",
-    "posted": "5 hours ago",
-    "applicants": "Be among the first 25 applicants",
-    "url": "https://www.linkedin.com/jobs/view/4503864621/",
-    "why": "Swooped Marketing Coordinator for an unnamed company, supporting event marketing, conferences, and product marketing. Remote, US. $55,000-$75,000 plus equity. Asks 1-3 years, so a stretch.",
-    "applyFirst": false,
-    "employment": "Full-time",
-    "stretch": true,
-    "notes": "New Thu Dec 24 ~1 AM ET. LinkedIn id 4503864621. Be among the first 25 applicants. Asks 1-3 years, so a stretch for a new grad. Recruiter posting for an unnamed company.",
-    "initials": "SW",
     "color": "#2563EB"
   },
   {
